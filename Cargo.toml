@@ -1,0 +1,16 @@
+[package]
+name = "rustls-orion"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+orion = "0.18.2"
+rustls = { version = "0.23", default-features = false }
+
+[dev-dependencies]
+
+[profile.dev]
+trim-paths = "all"
+
+[profile.release]
+trim-paths = "object"
