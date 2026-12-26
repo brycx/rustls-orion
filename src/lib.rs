@@ -1,4 +1,5 @@
 mod aead;
+mod der;
 mod hash;
 mod hmac;
 mod kx;

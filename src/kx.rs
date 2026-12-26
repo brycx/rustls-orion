@@ -199,7 +199,7 @@ impl ActiveKeyExchange for ActiveX25519MlKem768 {
         let (pq_share, x_share) = peer_pub_key.split_at(MLKEM768_CT);
         let x_ss = x25519::agree(&self.x_sk, x_share)?;
         let pq_ss = self.pq.complete(pq_share)?;
-        
+
         Ok(SharedSecret::from(
             [pq_ss.secret_bytes(), x_ss.secret_bytes()].concat(),
         ))
